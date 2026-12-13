@@ -1,0 +1,9 @@
+.venv/
+datasets/
+weights/
+yolov10/
+runs/
+*.pt
+*.zip
+__pycache__/
+.DS_Store

@@ -1,0 +1,11 @@
+# Python 3.9 (macOS, Apple Silicon). Код YOLOv10 ставиться окремо: pip install -e ./yolov10
+torch==2.5.1
+torchvision==0.20.1
+numpy==1.26.4
+opencv-python==4.10.0.84
+pycocotools==2.0.11
+safetensors==0.7.0
+# лише для веб-демо app.py
+gradio==4.44.1
+huggingface_hub==0.36.2
+pydantic==2.10.6
